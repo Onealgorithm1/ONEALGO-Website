@@ -26,13 +26,13 @@ import { StructuredData, createServiceSchema, createWebPageSchema } from "../../
  *    $60/hr with a 40-hour weekly minimum = the rate billed to a US client since 26 Oct 2026 (QBO); $15,000/month
  *    full-time architect = billed to another client from Aug 2026. Published because the pages AI assistants
  *    cite for "hire a Salesforce developer" show a price (probe 2026-12-10, onealgo-icm-oa runs/2026-12-09_2330). */
-export const SF_DEV_RATE = "$60 an hour";
-export const SF_ARCHITECT_MONTH = "$15,000 a month";
+import { SF_DEV_RATE, SF_ARCHITECT_MONTH } from "../../data/salesforceProof";
+export { SF_DEV_RATE, SF_ARCHITECT_MONTH };
 
 const PATH = "/services/hire-salesforce-developers";
 const URL_ = "https://onealgorithm.com" + PATH;
 const TITLE = "Hire Salesforce Developers | One Algorithm";
-const DESCRIPTION = "Hire Salesforce developers from $60 an hour, or a full-time Salesforce architect at $15,000 a month, from a listed Salesforce Consulting Partner serving clients nationwide. (610) 890-9711.";
+const DESCRIPTION = "Hire Salesforce developers from $60 an hour (40-hour weekly minimum) or a full-time architect at $15,000 a month. Listed Salesforce partner, nationwide. (610) 890-9711.";
 const OG_IMAGE = "https://onealgorithm.com/og-image.jpg";
 
 const L = (to: string, t: string) => <Link className="sf-link" to={to}>{t}</Link>;

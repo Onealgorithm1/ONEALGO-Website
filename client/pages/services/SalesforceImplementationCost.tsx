@@ -6,7 +6,7 @@ import {
   HUB_SERVICE_CARDS, SourcesDialog, Verify, AppExchangeEvidence, type SfFaqItem, type SfSource,
 } from "../../components/sf";
 import { CostPhases } from "../../components/sf/illus";
-import { SF_CERTIFICATIONS, SF_CERTIFIED_PEOPLE, SF_PHONE, SF_VERIFIED_LABEL } from "../../data/salesforceProof";
+import { SF_ARCHITECT_MONTH, SF_CERTIFICATIONS, SF_CERTIFIED_PEOPLE, SF_DEV_RATE, SF_PHONE, SF_VERIFIED_LABEL } from "../../data/salesforceProof";
 import { useSEO, getCanonicalUrl } from "../../hooks/use-seo";
 import {
   StructuredData, createServiceSchema, createLocalBusinessSchema, createWebPageSchema,
@@ -41,13 +41,15 @@ import {
 
 const PAGE_PATH = "/services/salesforce-implementation-cost";
 const PAGE_URL = `https://onealgorithm.com${PAGE_PATH}`;
-const TITLE = "Salesforce Implementation Cost & Consultant Rates (2026)";
+// 2026-12-10: "salesforce consulting cost" = 206 GSC impressions at pos 7.6, 0 clicks; the top results all carry the
+// exact phrase. Title leads with it; our own rates now sit beside the market ranges (fleet round 2, 12-10).
+const TITLE = "Salesforce Consulting Cost & Implementation Rates (2026)";
 const DESCRIPTION =
-  "Salesforce implementation cost in 2026: published ranges by company size, list prices and consultant rates. Free health check: (610) 890-9711.";
+  "Salesforce consulting cost in 2026: firms charge $90 to $300 an hour; our developers start at $60 an hour, with a 40-hour weekly minimum. (610) 890-9711.";
 const H1 = "What a Salesforce implementation costs";
 const PUBLISHED = "2026-10-03";
 /** The last real content edit (= the visible "Updated" date). */
-const UPDATED = "2026-10-23";
+const UPDATED = "2026-12-10";
 const CHECKED = "23 October 2026";
 const OG_IMAGE = "https://onealgorithm.com/media/salesforce/og/og-cost-phases.jpg";
 const OG_ALT =
@@ -703,7 +705,7 @@ export default function SalesforceImplementationCost() {
             title="What Salesforce consultants charge per hour"
             lede="Published rates run $90 to $300 an hour for a consulting firm and $25 to $250 for freelancers, in Ascendix's guide."
             leadIn="By the numbers:"
-            lead="Cynoteck puts certified Salesforce partners at $100 to $300 an hour and freelancers at $50 to $150."
+            lead={<>Cynoteck puts certified Salesforce partners at $100 to $300 an hour and freelancers at $50 to $150. Our Salesforce developers start at {SF_DEV_RATE}, with a 40-hour weekly minimum.</>}
             measure={false}
           >
             <GoDeeper label="where the in-house salary figures come from">
@@ -735,7 +737,8 @@ export default function SalesforceImplementationCost() {
           </SmartUnit>
           <SmartUnit level={3} className="sf-c4" delay={0.08} title="How we price" lede="A written scope first, then the work, then a handover." measure={false}>
             <GoDeeper label="how OneAlgorithm prices project and ongoing work">
-              <p className="sf-rule"><span className="sf-lead-in">Project work:</span> scoped in writing before anything starts, with the terms set in the written proposal.</p>
+              <p className="sf-rule"><span className="sf-lead-in">Published rates:</span> a Salesforce developer from {SF_DEV_RATE}, with a 40-hour weekly minimum, and a full-time Salesforce architect at {SF_ARCHITECT_MONTH}. <Link className="sf-link" to="/services/hire-salesforce-developers">Rates and roles</Link></p>
+              <p><span className="sf-lead-in">Project work:</span> scoped in writing before anything starts, with the terms set in the written proposal.</p>
               <p><span className="sf-lead-in">Ongoing work:</span> weekly administration and development, with hours reported every week.</p>
               <p><span className="sf-lead-in">Where to start:</span> the free one-week health check, with a license count and a rough cost before anyone signs.</p>
               <div className="sf-links"><Link className="sf-link" to={MS}>Salesforce managed services</Link></div>
@@ -743,7 +746,7 @@ export default function SalesforceImplementationCost() {
           </SmartUnit>
           <SmartUnit level={3} className="sf-c4" delay={0.16} title="Salesforce staff augmentation cost" lede="Salesforce staff augmentation adds Salesforce people to your team for as long as you need them, and the hourly rates above are the market's benchmark." measure={false}>
             <GoDeeper label="what staff augmentation costs, and how it is set">
-              <p className="sf-rule">Each engagement is scoped in writing before it starts, and the terms are set in the written proposal. For comparison, Ascendix puts freelancers at $25 to $250 an hour and consulting firms at $90 to $300.</p>
+              <p className="sf-rule">Our Salesforce developers start at {SF_DEV_RATE} with a 40-hour weekly minimum, and a full-time architect is {SF_ARCHITECT_MONTH}. For comparison, Ascendix puts freelancers at $25 to $250 an hour and consulting firms at $90 to $300.</p>
               <div className="sf-links"><Link className="sf-link" to={SA}>Salesforce staff augmentation</Link></div>
             </GoDeeper>
           </SmartUnit>

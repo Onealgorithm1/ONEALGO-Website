@@ -449,7 +449,7 @@ export default function SalesforceManagedServices() {
             title="How much do Salesforce managed services cost?"
             lede="Salesforce managed services are priced by scope and hours: the clouds you run, your users, how much customization and the hours each month."
             leadIn="What we do:"
-            lead="Our hours are billed at published rates: a Salesforce developer from $60 an hour, a full-time Salesforce architect at $15,000 a month. We size the monthly plan after the free health check and set it in a written proposal."
+            lead="Our hours are billed at published rates: a Salesforce developer from $60 an hour with a 40-hour weekly minimum, and a full-time Salesforce architect at $15,000 a month. We size the monthly plan after the free health check and set it in a written proposal."
           >
             <GoDeeper label="what other firms publish about price">
               <h3>What other firms publish about price</h3>
