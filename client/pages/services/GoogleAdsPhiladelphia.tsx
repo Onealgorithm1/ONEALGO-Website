@@ -43,8 +43,10 @@ import {
 
 const PATH = "/services/google-ads-philadelphia";
 const URL_ = "https://onealgorithm.com/services/google-ads-philadelphia";
-const TITLE = "Google Ads Management Philadelphia | PPC Agency | One Algorithm";
-const DESCRIPTION = "PPC agency for Philadelphia, from our Malvern office: the right radius, calls counted once, negatives first. Request a Google Ads audit: (610) 890-9711.";
+// 2026-12-10: "google ads agency philadelphia" 1,143 impr pos 10.5 and "google ads management philadelphia" 678 pos 8.4,
+// 0 clicks in 90 days; the title lacked "agency" next to "Google Ads".
+const TITLE = "Google Ads Agency Philadelphia | Google Ads Management";
+const DESCRIPTION = "Google Ads agency for Philadelphia businesses, from our Malvern office: account audit first, calls counted once, and the account stays in your name. (610) 890-9711.";
 const CONTACT = contactHref("Google Ads audit, Philadelphia", PATH, "google-ads");
 
 const LOCAL_FAILURES = [

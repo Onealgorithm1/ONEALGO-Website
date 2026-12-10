@@ -31,7 +31,7 @@ import {
 const PAGE_PATH = "/services/seo-chester-county";
 const PAGE_URL = "https://onealgorithm.com/services/seo-chester-county";
 const TITLE = "SEO Company in Chester County, PA | SEO Services, Malvern";
-const DESCRIPTION = "SEO company in Chester County, PA. Local SEO services from our Malvern office for Chester, Montgomery and Delaware County businesses. Call (610) 890-9711.";
+const DESCRIPTION = "Chester County SEO company in Malvern, PA: we audit your site and Google Business Profile, build one page per service and report in your own accounts. (610) 890-9711.";
 const OG_IMAGE = "https://onealgorithm.com/og-image.jpg";
 const READ_ON = "31 October 2026";
 const CASE = "/blog/seo-case-study-phantom-arcades";

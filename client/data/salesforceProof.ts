@@ -108,3 +108,8 @@ export const SF_PEOPLE_RECHECK_BY = "2027-02-01";
 
 /** ⛔ Owner-gated (spec §7.6). Empty string = no promise is shown. */
 export const SF_REPLY_PROMISE: string = "";
+
+/** Published rates (owner delegated 2026-12-10; matches current billing). The developer rate always carries
+ *  "40-hour weekly minimum" wherever it is shown. */
+export const SF_DEV_RATE = "$60 an hour";
+export const SF_ARCHITECT_MONTH = "$15,000 a month";
