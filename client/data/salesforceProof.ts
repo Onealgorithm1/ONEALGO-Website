@@ -93,7 +93,7 @@ export const SF_PEOPLE: SfPerson[] = [
     name: "Sreenivas Amirisetti",
     title: "Salesforce practice lead",
     statement:
-      "Sreenivas Amirisetti leads our Salesforce practice. His 16 active Salesforce certifications run from Platform Administrator to Application Architect.",
+      "Sreenivas Amirisetti leads our Salesforce practice. His 18 active Salesforce certifications run from Platform Administrator to Application Architect.",
     trailhead: "https://www.salesforce.com/trailblazer/samirisetti",
     verifyLabel: "Verify on his Trailblazer profile",
     linkedin: "https://www.linkedin.com/in/samirisetti/",
@@ -103,7 +103,8 @@ export const SF_PEOPLE: SfPerson[] = [
 /** "Holds … to Application Architect" depends on 7 certifications whose maintenance is due
  *  2026-12-04 (people-salesforce-evidence.md). scripts/plates-check.mjs fails the build from this
  *  date until someone re-reads his Trailblazer profile and moves it to the next due date. */
-export const SF_PEOPLE_RECHECK_BY = "2026-12-04";
+// Re-read 2026-12-10 (OA-1, Trailblazer via Chrome): 18 certifications, none expired. Next tripwire below.
+export const SF_PEOPLE_RECHECK_BY = "2027-02-01";
 
 /** ⛔ Owner-gated (spec §7.6). Empty string = no promise is shown. */
 export const SF_REPLY_PROMISE: string = "";

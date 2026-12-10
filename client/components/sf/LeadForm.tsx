@@ -36,7 +36,13 @@ const SERVICE_LABEL: Record<string, string> = { "IT Consulting": "IT Consulting 
 export const SF_NEEDS = ["Free health check", "Free call", "Developer by the hour or month", "Implementation", "Data migration", "Other"];
 const START_WHEN = ["This month", "1 to 3 months", "3 to 6 months", "Just researching"];
 
-const EMPTY = { name: "", firstName: "", lastName: "", email: "", phone: "", company: "", whatYouNeed: "", startWhen: "", message: "" };
+/* "How did you find us?" (2026-12-10, AI-search attribution): if the answer is an AI assistant, one more
+   optional box asks what they typed. Both land in the Lead description as "Found us:" and "Asked the AI:"
+   lines (functions/api/lead.js). This is how we learn which AI sends work and which questions to answer next. */
+const FOUND_VIA = ["Google search", "ChatGPT", "Claude", "Perplexity", "Gemini or a Google AI answer", "Microsoft Copilot", "A referral", "LinkedIn", "Other"];
+const AI_SOURCES = new Set(["ChatGPT", "Claude", "Perplexity", "Gemini or a Google AI answer", "Microsoft Copilot"]);
+
+const EMPTY = { name: "", firstName: "", lastName: "", email: "", phone: "", company: "", whatYouNeed: "", startWhen: "", foundVia: "", aiAsked: "", message: "" };
 type Field = keyof typeof EMPTY;
 
 /**
@@ -129,7 +135,7 @@ export function LeadForm({ short, idPrefix = "", formId, cta, heading, headingId
   }, [isSubmitted]);
 
   /* Warn before losing a part-filled form: arms once something is typed, disarms on submit. */
-  const hasContent = (Object.keys(EMPTY) as Field[]).some((k) => k !== "whatYouNeed" && k !== "startWhen" && formData[k].trim() !== "");
+  const hasContent = (Object.keys(EMPTY) as Field[]).some((k) => k !== "whatYouNeed" && k !== "startWhen" && k !== "foundVia" && formData[k].trim() !== "");
   React.useEffect(() => {
     if (!hasContent || isSubmitted) return;
     const warn = (e: BeforeUnloadEvent) => {
@@ -195,6 +201,8 @@ export function LeadForm({ short, idPrefix = "", formId, cta, heading, headingId
           company: formData.company,
           whatYouNeed: formData.whatYouNeed,
           startWhen: formData.startWhen || undefined,
+          foundVia: formData.foundVia || undefined,
+          aiAsked: AI_SOURCES.has(formData.foundVia) ? formData.aiAsked || undefined : undefined,
           message: formData.message,
           topic: topic || undefined,
           page: from || window.location.pathname,
@@ -331,6 +339,14 @@ export function LeadForm({ short, idPrefix = "", formId, cta, heading, headingId
             </div>
           </>
         )}
+        <div>
+          <label htmlFor={id("foundVia")}>How did you find us? (optional)</label>
+          <select id={id("foundVia")} name="foundVia" value={formData.foundVia} onChange={handleChange} disabled={isSubmitting}>
+            <option value="">Pick one</option>
+            {FOUND_VIA.map((s) => <option key={s} value={s}>{s}</option>)}
+          </select>
+        </div>
+        {AI_SOURCES.has(formData.foundVia) && field("aiAsked", "What did you ask it? (optional)", { type: "text", autoComplete: "off" })}
         {/* The bot check, visible: a check that runs silently on everyone is something a privacy policy has to disclose anyway. */}
         <div>
           <div ref={widgetHost} style={{ minHeight: 65 }} />

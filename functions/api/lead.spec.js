@@ -141,6 +141,14 @@ describe("POST /api/lead", () => {
     expect(description.startsWith("Service: Free call\n\nStart: 1 to 3 months")).toBe(true);
   });
 
+  it("writes how they found us and what they asked the AI as description lines", async () => {
+    const calls = stubFetch();
+    await onRequest({ request: post({ ...GOOD, foundVia: "ChatGPT", aiAsked: "best Salesforce partner for a small business" }), env: ENV });
+    const description = new URLSearchParams(calls[1].init.body).get("description");
+    expect(description).toContain("Found us: ChatGPT");
+    expect(description).toContain("Asked the AI: best Salesforce partner for a small business");
+  });
+
   it("sends no phone, topic or page lines when they are not given", async () => {
     const calls = stubFetch();
     await onRequest({ request: post(GOOD), env: ENV });

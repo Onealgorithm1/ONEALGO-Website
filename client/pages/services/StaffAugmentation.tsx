@@ -51,7 +51,7 @@ const COST_COMPLIANCE: EUnit[] = [
   {
     id: "h-cost", title: "What staff augmentation costs",
     lede: "Cost follows the role, the seniority you need, how long you need the person and where they work.",
-    lead: "We quote in writing once we know the work, and publish no rate card.",
+    lead: "Salesforce developers start at $60 an hour with a 40-hour weekly minimum; other roles are quoted in writing once we know the work.",
     points: ["Role and seniority required", "Length of the engagement", "Location and hours"],
   },
   {

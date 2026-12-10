@@ -67,11 +67,11 @@ export const SREENIVAS: SfPerson = {
   title: "Salesforce practice lead",
   pronoun: "he",
   statement:
-    "Sreenivas Amirisetti leads our Salesforce practice. His 16 active Salesforce certifications run from Platform Administrator to Application Architect.",
+    "Sreenivas Amirisetti leads our Salesforce practice. His 18 active Salesforce certifications run from Platform Administrator to Application Architect.",
   trailhead: "https://www.salesforce.com/trailblazer/samirisetti",
   linkedin: "https://www.linkedin.com/in/samirisetti/",
   range: "Platform Administrator to Application Architect",
-  verifiedLabel: "4 November 2026",
+  verifiedLabel: "10 December 2026",
   // Order = Sreenivas's own list, his WhatsApp to Louis 2026-11-04 8:38 am ET (Integration before Data).
   badges: [
     b("application-architect"), b("system-architect"), b("platform-integration-architect"), b("platform-data-architect"),
