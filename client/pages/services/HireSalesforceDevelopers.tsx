@@ -21,12 +21,18 @@ import { StructuredData, createServiceSchema, createWebPageSchema } from "../../
  * ⛔ FACTS: only what other pages already publish. AppExchange counts from salesforceProof.ts; people from sfPeople.ts
  *    (PersonCredentials); delivered work from SF_DELIVERED (DeliveredLedger); "ongoing Salesforce development for a
  *    lending company since April 2026", client never named, no figures; E-Verify covers our own employees only.
- *    NO rate, time-to-start, bench size, fill rate or years of experience. */
+ *    NO time-to-start, bench size, fill rate or years of experience.
+ * RATES (2026-12-10, Louis delegated the price decision: "use your best judgment ... this is all about data"):
+ *    $60/hr with a 40-hour weekly minimum = the rate billed to a US client since 26 Oct 2026 (QBO); $15,000/month
+ *    full-time architect = billed to another client from Aug 2026. Published because the pages AI assistants
+ *    cite for "hire a Salesforce developer" show a price (probe 2026-12-10, onealgo-icm-oa runs/2026-12-09_2330). */
+export const SF_DEV_RATE = "$60 an hour";
+export const SF_ARCHITECT_MONTH = "$15,000 a month";
 
 const PATH = "/services/hire-salesforce-developers";
 const URL_ = "https://onealgorithm.com" + PATH;
 const TITLE = "Hire Salesforce Developers | One Algorithm";
-const DESCRIPTION = "Hire Salesforce developers, admins and architects who work inside your team, from a listed Salesforce Consulting Partner in Malvern, PA. (610) 890-9711.";
+const DESCRIPTION = "Hire Salesforce developers from $60 an hour, or a full-time Salesforce architect at $15,000 a month, from a listed Salesforce Consulting Partner serving clients nationwide. (610) 890-9711.";
 const OG_IMAGE = "https://onealgorithm.com/og-image.jpg";
 
 const L = (to: string, t: string) => <Link className="sf-link" to={to}>{t}</Link>;
@@ -36,7 +42,7 @@ const FAQS: SfFaqItem[] = [
   { q: "Who manages the Salesforce developer day to day?", a: "You do. Your lead sets the priorities, and the developer works in your org, your sandboxes, your ticket queue and your standups. We stay in touch with you and with the developer, and raise problems early." },
   { q: "Which Salesforce roles can you place?", a: "Salesforce developers, administrators and architects. Salesforce is where our delivery record is, so it is where we lead. We tell you whether we have the right person before you spend time interviewing." },
   { q: "Are your Salesforce developers certified?", a: `Salesforce's AppExchange record lists ${SF_CERTIFIED_PEOPLE} Salesforce-certified people at OneAlgorithm holding ${SF_CERTIFICATIONS} certifications (read ${SF_VERIFIED_LABEL}). You can open the listing and check it yourself. Ask who will do your work and look them up on Trailblazer.` },
-  { q: "What does it cost to hire a Salesforce developer this way?", a: "It follows the role, the seniority, how long you need the person and the hours. We quote in writing once we know the work, and we publish no rate card. For published market ranges on Salesforce projects, see our cost guide.", link: { to: "/services/salesforce-implementation-cost", label: "Salesforce implementation cost guide" } },
+  { q: "What does it cost to hire a Salesforce developer this way?", a: "A Salesforce developer starts at $60 an hour, with a 40-hour weekly minimum. A full-time Salesforce architect is $15,000 a month. The rate in your written agreement follows the role and the seniority you need. For market ranges on whole Salesforce projects, see our cost guide.", link: { to: "/services/salesforce-implementation-cost", label: "Salesforce implementation cost guide" } },
   { q: "Staff augmentation or managed services: which do I need?", a: "If you want a Salesforce person working to your own backlog under your lead, that is staff augmentation, and it is this page. If you want us to run the org week by week and be accountable for it, that is managed services.", link: { to: "/services/salesforce-managed-services", label: "Salesforce managed services" } },
   { q: "Can the Salesforce developer work remotely with our team?", a: "Yes. Salesforce work happens inside your org, so it runs remotely from our Malvern, Pennsylvania office with teams across the United States. In-person sessions happen when the project calls for them, easiest around Philadelphia." },
   { q: "Who employs the Salesforce developer you place?", a: "We tell you in writing before work starts. Our E-Verify account covers our own employees only and does not cover subcontractors." },
@@ -68,7 +74,7 @@ export default function HireSalesforceDevelopers() {
           URL_,
         )}
       />
-      <StructuredData data={createWebPageSchema(TITLE, DESCRIPTION, URL_, { dateModified: "2026-11-01" })} />
+      <StructuredData data={createWebPageSchema(TITLE, DESCRIPTION, URL_, { dateModified: "2026-12-10" })} />
 
       <SfPage crumbs={[{ label: "Salesforce", to: "/services/salesforce" }, { label: "Hire Salesforce developers" }]}>
         <EVStyles />
@@ -96,6 +102,19 @@ export default function HireSalesforceDevelopers() {
             <p>For technical roles beyond Salesforce, see {L("/services/staff-augmentation", "IT staff augmentation services")}.</p>
           </GoDeeper>
         </BridgePlate>
+
+        <SmartSection id="rates" tone="paper" heading={{ id: "h-rates", title: "What it costs to hire a Salesforce developer", lede: "A contract Salesforce developer from us starts at $60 an hour, with a 40-hour weekly minimum." }}>
+          <table className="w-full border-collapse text-left text-[15px] leading-snug sm:text-base">
+            <caption className="sr-only">One Algorithm Salesforce staff augmentation rates</caption>
+            <thead><tr><th scope="col" className="pb-3 pr-3 font-semibold">Role</th><th scope="col" className="pb-3 pr-3 font-semibold">Rate</th><th scope="col" className="pb-3 pr-3 font-semibold">Best for</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4 font-semibold">Salesforce developer</th><td className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4">From {SF_DEV_RATE}, 40-hour weekly minimum</td><td className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4">Flow, Apex, integrations and data work on your backlog</td></tr>
+              <tr><th scope="row" className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4 font-semibold">Salesforce architect, full time</th><td className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4">{SF_ARCHITECT_MONTH}</td><td className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4">Org design, multi-cloud and integration decisions, technical lead for your team</td></tr>
+              <tr><th scope="row" className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4 font-semibold">Org review before you hire</th><td className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4">Free, one week</td><td className="border-t border-sf-hairline px-3 py-3 align-top sm:px-4">Finding out what the org needs first: {L("/services/salesforce-health-check", "the free Salesforce health check")}</td></tr>
+            </tbody>
+          </table>
+          <p className="sf-mono" style={{ marginTop: 16 }}>Rates checked December 10, 2026. Your written agreement sets the final rate for the role.</p>
+        </SmartSection>
 
         <OfferBand heading="Have a Salesforce seat to fill?" line="Tell us the org, the work and who they report to. We say whether we have the person." label="Talk to a consultant" />
 

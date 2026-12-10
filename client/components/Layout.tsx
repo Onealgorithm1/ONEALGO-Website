@@ -214,7 +214,7 @@ function Layout({ children }: LayoutProps) {
   // The hub is the free-call landing page (ads path B): its header and call-bar button must not offer the health
   // check above the fold (final-plan-2026-11-17). Every other Salesforce page keeps "Free health check".
   const sfCtaLabel = location.pathname.replace(/\/+$/, "") === "/services/salesforce" ? "Request a free call" : "Free health check";
-  const usesSfMarks = isSalesforce || location.pathname.startsWith("/services/hire-salesforce-developers");
+  const usesSfMarks = isSalesforce || location.pathname.startsWith("/services/hire-salesforce-developers") || location.pathname.startsWith("/guides/salesforce-");
   const pageOffer = offerFor(location.pathname);
   // Salesforce pages use the wide frame (addendum 2026-10-23). Header, footer
   // and every Section/PageHero inside <main> read this one value, so their
@@ -1246,6 +1246,7 @@ function Layout({ children }: LayoutProps) {
               <FooterLink to="/services/salesforce-consultant-philadelphia">Salesforce Consultant Philadelphia</FooterLink>
               <FooterLink to="/services/salesforce-consulting-partner-pennsylvania">Salesforce Partner in Pennsylvania</FooterLink>
               <FooterLink to="/services/hire-salesforce-developers">Hire Salesforce developers</FooterLink>
+              <FooterLink to="/guides/salesforce-consulting-partners-for-small-business">Choosing a Salesforce partner</FooterLink>
             </FooterSection>
 
             <FooterSection title="Industries">

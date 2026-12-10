@@ -132,6 +132,9 @@ const StaffAugmentation = lazy(
 const HireSalesforceDevelopers = lazy(
   () => import("./pages/services/HireSalesforceDevelopers"),
 );
+const SalesforcePartnerGuide = lazy(
+  () => import("./pages/guides/SalesforcePartnerGuide"),
+);
 const ITConsulting = lazy(() => import("./pages/services/ITConsulting"));
 const Salesforce = lazy(() => import("./pages/services/Salesforce"));
 const Zendesk = lazy(() => import("./pages/services/Zendesk"));
@@ -311,6 +314,7 @@ const App = () => (
                 path="/services/hire-salesforce-developers"
                 element={<HireSalesforceDevelopers />}
               />
+              <Route path="/guides/salesforce-consulting-partners-for-small-business" element={<SalesforcePartnerGuide />} />
               <Route
                 path="/services/it-consulting"
                 element={<ITConsulting />}

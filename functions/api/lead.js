@@ -51,6 +51,9 @@ const LIMITS = {
   // Salesforce ad landing forms (2026-11-18): "When do you want to start?". No Lead field holds it, so it is a
   // "Start:" line in the description, read by whoever qualifies the lead (start within 6 months).
   startWhen: 40,
+  // "How did you find us?" + what they asked an AI assistant (2026-12-10): description lines only.
+  foundVia: 40,
+  aiAsked: 255,
 };
 
 /** Where the lead came from, as plain lines for the Lead description: the page
@@ -207,6 +210,8 @@ export async function onRequest({ request, env }) {
     [
       need && `Service: ${need}`,
       field("startWhen") && `Start: ${field("startWhen")}`,
+      field("foundVia") && `Found us: ${field("foundVia")}`,
+      field("aiAsked") && `Asked the AI: ${field("aiAsked")}`,
       // Proof of texting consent for A2P 10DLC: when and from which page the box was ticked.
       body.smsConsent === true && field("phone") && `Text consent: yes, ticked on the form ${new Date().toISOString()}`,
       field("topic") && `Topic: ${field("topic")}`,

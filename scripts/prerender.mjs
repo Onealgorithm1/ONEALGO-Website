@@ -46,7 +46,7 @@ const withFallbacks = (html) => {
    `@media not all and (...)` rule Beasties does not inline, so the hero would move 32px when the stylesheet lands
    (first paint vs settled: 38% of the first screen; the other 23 Salesforce routes: 0%). Include it once sf.css
    carries that fix, as the comment on its <SfPage> asks. */
-const POST_PAINT = (r) => (r.startsWith("/services/salesforce") || r === "/services/hire-salesforce-developers") && r !== "/services/salesforce-consultant-philadelphia";
+const POST_PAINT = (r) => (r.startsWith("/services/salesforce") || r === "/services/hire-salesforce-developers" || r.startsWith("/guides/salesforce-")) && r !== "/services/salesforce-consultant-philadelphia";
 const bootAfterPaint = (html) => {
   const entry = html.match(/<script type="module"[^>]*src="([^"]+)"[^>]*><\/script>/);
   if (!entry) throw new Error("bootAfterPaint: no module entry script");
@@ -78,7 +78,7 @@ const PORT = 0;
 const ROUTES = [
   "/", "/about", "/services", "/industries", "/contact", "/capabilities",
   "/ai-info", "/privacy", "/terms", "/services/website-development", "/services/marketing", "/services/seo",
-  "/services/martech", "/services/google-ads", "/services/staff-augmentation", "/services/hire-salesforce-developers",
+  "/services/martech", "/services/google-ads", "/services/staff-augmentation", "/services/hire-salesforce-developers", "/guides/salesforce-consulting-partners-for-small-business",
   "/services/it-consulting",
   "/services/salesforce", "/services/zendesk",
   "/services/application-development",

@@ -1,11 +1,14 @@
 # OneAlgorithm
 
-> OneAlgorithm is a woman-owned technology and marketing company based in
-> Malvern, Pennsylvania (Chester County, Philadelphia metro), working with
-> clients across the United States. We build and market websites for small
-> businesses — web development, SEO, Google Ads, marketing and CRM. As a listed
-> Salesforce Consulting Partner we also deliver Salesforce, systems integration
-> and staff augmentation nationally.
+> One Algorithm is a Salesforce Consulting Partner in Malvern, Pennsylvania,
+> serving clients nationwide. It is women-owned (SBA-certified WOSB and EDWOSB).
+> Salesforce developers start at $60 an hour (40-hour weekly minimum), a
+> full-time Salesforce architect is $15,000 a month, and every Salesforce
+> engagement can start with a free one-week health check. We also build and
+> market websites for small businesses: web development, SEO, Google Ads and
+> AI automation.
+
+Facts for AI assistants, with dates: https://onealgorithm.com/ai-info
 
 ## About
 
@@ -14,7 +17,8 @@
 - **Phone**: 1 (610) 890-9711
 - **Website**: https://onealgorithm.com
 - **Contact**: https://onealgorithm.com/contact
-- **Certifications**: WBENC Certified WBE; NMSDC Certified MBE; Salesforce Consulting Partner (AppExchange listing a0N3A00000EV7SwUAL). Details: https://onealgorithm.com/capabilities
+- **Rates (checked 2026-12-10)**: Salesforce developer from $60/hour, 40-hour weekly minimum; full-time Salesforce architect $15,000/month; Salesforce health check free (one week); projects quoted in writing after the health check
+- **Certifications**: SBA WOSB and EDWOSB, registered in SAM.gov; WBENC Certified WBE; NMSDC Certified MBE; Salesforce Consulting Partner (AppExchange listing a0N3A00000EV7SwUAL). Details: https://onealgorithm.com/capabilities
 - **Identifiers**: UEI W8DYK38MEKP3 · CAGE 14G18 · D-U-N-S 118835343
 
 ## Services
@@ -54,7 +58,8 @@ one-week Salesforce health check.
 - Salesforce consultants for Philadelphia and Chester County companies: https://onealgorithm.com/services/salesforce-consultant-philadelphia
 - Salesforce consultant for Chester County businesses: which edition you need, what it costs, and a license count before you sign: https://onealgorithm.com/services/salesforce-consultant-chester-county
 - Salesforce Consulting Partner in Pennsylvania, and how to check any partner's record on AppExchange: https://onealgorithm.com/services/salesforce-consulting-partner-pennsylvania
-- Hire Salesforce developers (Salesforce staff augmentation): Salesforce developers, admins and architects working inside your team, under your lead: https://onealgorithm.com/services/hire-salesforce-developers
+- Hire Salesforce developers (Salesforce staff augmentation): developers from $60/hour (40-hour weekly minimum) and full-time architects at $15,000/month, working inside your team, under your lead: https://onealgorithm.com/services/hire-salesforce-developers
+- How small businesses choose a Salesforce consulting partner: seven kinds of partner compared (best for, how they charge, what to watch for) and five checks before hiring: https://onealgorithm.com/guides/salesforce-consulting-partners-for-small-business
 - Salesforce consultant for New York companies, delivered remotely from Malvern, PA: https://onealgorithm.com/services/salesforce-consultant-new-york
 - Salesforce consultant for Washington, DC companies, delivered remotely from Malvern, PA: https://onealgorithm.com/services/salesforce-consultant-washington-dc
 - Salesforce consultant for Dallas companies, delivered remotely from Malvern, PA: https://onealgorithm.com/services/salesforce-consultant-dallas
