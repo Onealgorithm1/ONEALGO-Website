@@ -52,7 +52,7 @@ const FAQS: SfFaqItem[] = [
   { q: "What is Zendesk?", a: "Zendesk is customer service software that manages support tickets across email, chat, phone and web. Zendesk says it serves more than 80,000 companies and lists more than 1,800 apps, partners and integrations in its Marketplace. Our figures come from Zendesk's own partner page." },
   { q: "Is Zendesk a CRM?", a: "Not by itself. Zendesk handles support: tickets, queues, macros and a help center. The CRM role, with accounts, opportunities and pipeline, belongs to Salesforce or a similar system. Many teams run both and connect them, so an agent sees the account and a rep sees the open tickets.", link: { to: "#vs-h", label: "Zendesk or Salesforce Service Cloud?" } },
   { q: "Can Zendesk work with Microsoft 365?", a: "In principle, yes, through integrations. Shared mailboxes can route into Zendesk, and side conversations can go out to Outlook and Teams for people who are not agents. We scope it per tenant, because mailbox rules and permissions differ, and test it in a sandbox first." },
-  { q: "How much does Zendesk cost?", a: "Zendesk sets and publishes its own plan prices, so check zendesk.com for the current plans. Our implementation work is scoped separately, in writing, once we know your channels, groups, automations and integrations. We publish no rate card, and we do not resell Zendesk plans." },
+  { q: "How much does Zendesk cost?", a: "Zendesk sets and publishes its own plan prices, so check zendesk.com for the current plans. Our implementation work is scoped separately, in writing, once we know your channels, groups, automations and integrations. We do not resell Zendesk plans." },
   { q: "What do you need from us to start?", a: "Four things: your ticket volume, the channels you answer on, the help desk you use today and the systems that must connect. A paragraph is enough to begin. We come back with questions and a view of what we would change first.", link: { to: "/contact#need=enterprise", label: "Talk to a consultant" } },
   { q: "How do I choose a Zendesk consultant?", a: "Ask for named references, a written scope, the name of the person who does the work and who owns the configuration afterwards. We are a Zendesk partner under an agreement signed in 2026, and we scope every implementation in writing.", link: { to: "/services/it-consulting", label: "IT consulting services" } },
 ];
@@ -225,7 +225,7 @@ export default function Zendesk() {
             headingId="h-cost"
             title="What a Zendesk implementation costs"
             lede="Cost follows scope: channels, groups, automations, integrations and how much existing data comes across."
-            lead="Zendesk publishes its own plan prices. Our work is scoped in writing once we know the setup, and we publish no rate card."
+            lead="Zendesk publishes its own plan prices. Our work is scoped and priced in writing once we know the setup."
             points={["Channels and groups to configure", "Integrations with Salesforce and Microsoft 365", "Data coming from another help desk"]}
           />
         </SmartSection>
