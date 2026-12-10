@@ -47,7 +47,7 @@ const COST_CHOOSE: EUnit[] = [
   {
     id: "h-cost", title: "What IT consulting costs",
     lede: "Cost follows scope: how many systems, how much has to be inspected, and whether we advise or also build.",
-    lead: "Every engagement is scoped in writing before work starts, and we publish no rate card.",
+    lead: "Every engagement is scoped and priced in writing before work starts.",
     points: ["Number of systems and sites in scope", "Advice only, or advice plus delivery", "How much documentation already exists"],
   },
   {
